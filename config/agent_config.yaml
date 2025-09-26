@@ -1,0 +1,10 @@
+#Parameters for the robot
+#Logging
+robot_name: 0
+n_agents: 2
+
+#Patrolling
+start_node: 1
+route: Full_Office_short.csv
+adjacency: Full_Office_short_Adjacency.json
+speed: slow

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="three_d" default="false" />
+
+  <node pkg="laser_filters" type="scan_to_scan_filter_chain" name="laser_filter">
+      <rosparam command="load" file="$(find leo_navigation)/config/laser_config.yaml"/>
+  </node>
+
+  <node if="$(arg three_d)"
+    name="imu_filter_node"
+    pkg="imu_filter_madgwick"
+    type="imu_filter_node">
+    <remap from="imu" to="imu2"/>
+    <param name="use_magnetic_field_msg" value="false" />
+    <rosparam command="load"
+      file="$(find leo_navigation)/config/imu_filter_node.yaml" />
+  </node>
+
+  <node name="ekf_localization_global_node" pkg="robot_localization" type="ekf_localization_node" clear_params="true">
+    <rosparam command="load" file="$(find leo_navigation)/config/ekf_localization_node/ekf_3d_global.yaml"/>
+    <remap from='/odometry/filtered' to='/odometry/filtered/global'/>
+	  <param name="wait_for_datum" value="false"/>
+  </node>
+
+</launch>

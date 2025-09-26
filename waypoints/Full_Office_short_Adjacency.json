@@ -1,0 +1,62 @@
+{
+    "3": {
+        "label": "",
+        "neighbours": [
+            1,
+            4,
+            5
+        ],
+        "values": [true,true,false,false],
+        "position": {
+            "x": 4.90204572677612,
+            "y": -8.49644374847412
+        }
+    },
+    "0": {
+        "label": "",
+        "neighbours": [
+            1
+        ],
+        "values": [false,true,true,true],
+        "position": {
+            "x": 5.24773120880127,
+            "y": -1.50310730934143
+        }
+    },
+    "1": {
+        "label": "",
+        "neighbours": [
+            0,
+            2,
+            3
+        ],
+        "values": [false,false,false,true],
+        "position": {
+            "x": 4.31698751449585,
+            "y": -3.74898838996887
+        }
+    },
+    "4": {
+        "label": "",
+        "neighbours": [
+            3
+        ],
+        "values": [true,false,false,true],
+        "position": {
+            "x": 2.77837824821472,
+            "y": -8.52617835998535
+        }
+    },
+    "2": {
+        "label": "",
+        "neighbours": [
+            1
+        ],
+        "values": [true,true,true,false],
+        "position": {
+            "x": 1.65064263343811,
+            "y": -3.82470178604126
+        }
+    }
+}
+
